@@ -1,6 +1,6 @@
 # IBM Introduction to Data Science Professional Certificate 🚀
 
-Welcome to my repository! This space is dedicated to storing my Jupyter Notebooks and scripts developed throughout the **Tools for Data Science course** from the **IBM Introduction to Data Science Professional Certificate**.
+Welcome to my repository! This space is dedicated to storing my Jupyter Notebooks and scripts developed throughout the **Tools for Data Science course** from the **IBM Data Science Professional Certificate**.
 
 ## Review (December 2026)
 
